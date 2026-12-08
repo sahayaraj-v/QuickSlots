@@ -1,0 +1,72 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build & Publish macOS Release
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Determine release tag
+        id: meta
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            TAG="${{ github.event.inputs.tag }}"
+          else
+            TAG="${GITHUB_REF_NAME}"
+          fi
+          VERSION="${TAG#v}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Run unit tests
+        run: ./test.sh
+
+      - name: Build Universal QuickSlots.app
+        run: ./build.sh --release --universal --version "${{ steps.meta.outputs.version }}"
+
+      - name: Verify Universal binary & bundle
+        run: |
+          plutil -lint build/QuickSlots.app/Contents/Info.plist
+          codesign --verify --deep --strict build/QuickSlots.app
+          lipo -info build/QuickSlots.app/Contents/MacOS/QuickSlots
+
+      - name: Package zip archive & checksum
+        env:
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          ARCHIVE="build/QuickSlots-${TAG}-macos-universal.zip"
+          ditto -c -k --sequesterRsrc --keepParent build/QuickSlots.app "$ARCHIVE"
+          (cd build && shasum -a 256 "$(basename "$ARCHIVE")" > "$(basename "$ARCHIVE").sha256")
+          ls -lh build/
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          ARCHIVE="build/QuickSlots-${TAG}-macos-universal.zip"
+          SHA="${ARCHIVE}.sha256"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ARCHIVE" "$SHA" --clobber
+          else
+            gh release create "$TAG" "$ARCHIVE" "$SHA" \
+              --title "QuickSlots ${TAG}" \
+              --generate-notes
+          fi

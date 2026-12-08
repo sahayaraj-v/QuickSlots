@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Build & Test (macOS)
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Swift version
+        run: swift --version
+
+      - name: Lint plists & Xcode project
+        run: |
+          plutil -lint QuickSlots.xcodeproj/project.pbxproj
+          plutil -lint QuickSlots/Resources/Info.plist
+          plutil -lint QuickSlots/Resources/QuickSlots.entitlements
+
+      - name: Run unit tests
+        run: ./test.sh
+
+      - name: Build QuickSlots.app (Release)
+        run: ./build.sh --release
+
+      - name: Verify app bundle
+        run: |
+          plutil -lint build/QuickSlots.app/Contents/Info.plist
+          codesign --verify --deep --strict build/QuickSlots.app
+          file build/QuickSlots.app/Contents/MacOS/QuickSlots
