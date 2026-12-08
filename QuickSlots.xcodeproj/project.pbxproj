@@ -1,0 +1,519 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000010000000000000001 /* QuickSlotsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000010000000000000001 /* QuickSlotsApp.swift */; };
+		AA1000020000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000020000000000000001 /* AppDelegate.swift */; };
+		AA1000030000000000000001 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000030000000000000001 /* AppCoordinator.swift */; };
+		AA1000040000000000000001 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000040000000000000001 /* StatusBarController.swift */; };
+		AA1000050000000000000001 /* PopoverViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000050000000000000001 /* PopoverViewModel.swift */; };
+		AA1000060000000000000001 /* PopoverContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000060000000000000001 /* PopoverContentView.swift */; };
+		AA1000070000000000000001 /* SlotRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000070000000000000001 /* SlotRowView.swift */; };
+		AA1000080000000000000001 /* PopoverKeyMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000080000000000000001 /* PopoverKeyMonitor.swift */; };
+		AA1000090000000000000001 /* HotkeyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000090000000000000001 /* HotkeyModels.swift */; };
+		AA1000100000000000000001 /* CarbonHotkeyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000100000000000000001 /* CarbonHotkeyEngine.swift */; };
+		AA1000110000000000000001 /* EventTapHotkeyEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000110000000000000001 /* EventTapHotkeyEngine.swift */; };
+		AA1000120000000000000001 /* GlobalHotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000120000000000000001 /* GlobalHotkeyManager.swift */; };
+		AA1000130000000000000001 /* AccessibilityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000130000000000000001 /* AccessibilityManager.swift */; };
+		AA1000140000000000000001 /* WindowSwitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000140000000000000001 /* WindowSwitcher.swift */; };
+		AA1000150000000000000001 /* OnboardingWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000150000000000000001 /* OnboardingWindowController.swift */; };
+		AA1000160000000000000001 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000160000000000000001 /* SettingsWindowController.swift */; };
+		AA1000170000000000000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000170000000000000001 /* SettingsView.swift */; };
+		AA1000180000000000000001 /* LaunchAtLoginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000180000000000000001 /* LaunchAtLoginManager.swift */; };
+		AA1000190000000000000001 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000190000000000000001 /* SettingsStore.swift */; };
+		AA1000200000000000000001 /* SlotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000200000000000000001 /* SlotStore.swift */; };
+		AA1000210000000000000001 /* AppCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000210000000000000001 /* AppCatalog.swift */; };
+		AA1000220000000000000001 /* MiniSwitcherController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000220000000000000001 /* MiniSwitcherController.swift */; };
+		AA1000230000000000000001 /* MiniSwitcherHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1000230000000000000001 /* MiniSwitcherHUDView.swift */; };
+		AA1000240000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB1000240000000000000001 /* Assets.xcassets */; };
+		AA2000010000000000000001 /* SlotStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000010000000000000001 /* SlotStoreTests.swift */; };
+		AA2000020000000000000001 /* SettingsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000020000000000000001 /* SettingsStoreTests.swift */; };
+		AA2000030000000000000001 /* FuzzyMatcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000030000000000000001 /* FuzzyMatcherTests.swift */; };
+		AA2000040000000000000001 /* MiniSwitcherStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000040000000000000001 /* MiniSwitcherStateTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC1000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FF0000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD1000010000000000000001;
+			remoteInfo = QuickSlots;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB0000010000000000000001 /* QuickSlots.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickSlots.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000020000000000000001 /* QuickSlotsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuickSlotsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB1000010000000000000001 /* QuickSlotsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickSlotsApp.swift; sourceTree = "<group>"; };
+		BB1000020000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BB1000030000000000000001 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		BB1000040000000000000001 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		BB1000050000000000000001 /* PopoverViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverViewModel.swift; sourceTree = "<group>"; };
+		BB1000060000000000000001 /* PopoverContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverContentView.swift; sourceTree = "<group>"; };
+		BB1000070000000000000001 /* SlotRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotRowView.swift; sourceTree = "<group>"; };
+		BB1000080000000000000001 /* PopoverKeyMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverKeyMonitor.swift; sourceTree = "<group>"; };
+		BB1000090000000000000001 /* HotkeyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyModels.swift; sourceTree = "<group>"; };
+		BB1000100000000000000001 /* CarbonHotkeyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarbonHotkeyEngine.swift; sourceTree = "<group>"; };
+		BB1000110000000000000001 /* EventTapHotkeyEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTapHotkeyEngine.swift; sourceTree = "<group>"; };
+		BB1000120000000000000001 /* GlobalHotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotkeyManager.swift; sourceTree = "<group>"; };
+		BB1000130000000000000001 /* AccessibilityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityManager.swift; sourceTree = "<group>"; };
+		BB1000140000000000000001 /* WindowSwitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowSwitcher.swift; sourceTree = "<group>"; };
+		BB1000150000000000000001 /* OnboardingWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingWindowController.swift; sourceTree = "<group>"; };
+		BB1000160000000000000001 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		BB1000170000000000000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB1000180000000000000001 /* LaunchAtLoginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginManager.swift; sourceTree = "<group>"; };
+		BB1000190000000000000001 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		BB1000200000000000000001 /* SlotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotStore.swift; sourceTree = "<group>"; };
+		BB1000210000000000000001 /* AppCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCatalog.swift; sourceTree = "<group>"; };
+		BB1000220000000000000001 /* MiniSwitcherController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniSwitcherController.swift; sourceTree = "<group>"; };
+		BB1000230000000000000001 /* MiniSwitcherHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniSwitcherHUDView.swift; sourceTree = "<group>"; };
+		BB1000240000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB1000250000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB1000260000000000000001 /* QuickSlots.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuickSlots.entitlements; sourceTree = "<group>"; };
+		BB2000010000000000000001 /* SlotStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotStoreTests.swift; sourceTree = "<group>"; };
+		BB2000020000000000000001 /* SettingsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStoreTests.swift; sourceTree = "<group>"; };
+		BB2000030000000000000001 /* FuzzyMatcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuzzyMatcherTests.swift; sourceTree = "<group>"; };
+		BB2000040000000000000001 /* MiniSwitcherStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniSwitcherStateTests.swift; sourceTree = "<group>"; };
+		BB3000010000000000000001 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE1000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE2000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GG0000010000000000000001 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				BB3000010000000000000001 /* README.md */,
+				GG1000010000000000000001 /* QuickSlots */,
+				GG2000010000000000000001 /* QuickSlotsTests */,
+				GG0000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GG0000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* QuickSlots.app */,
+				BB0000020000000000000001 /* QuickSlotsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GG1000010000000000000001 /* QuickSlots */ = {
+			isa = PBXGroup;
+			children = (
+				GG1000020000000000000001 /* App */,
+				GG1000030000000000000001 /* MenuBar */,
+				GG1000040000000000000001 /* Popover */,
+				GG1000050000000000000001 /* Hotkeys */,
+				GG1000060000000000000001 /* Accessibility */,
+				GG1000070000000000000001 /* Settings */,
+				GG1000080000000000000001 /* Persistence */,
+				GG1000090000000000000001 /* HUD */,
+				GG1000100000000000000001 /* Resources */,
+			);
+			path = QuickSlots;
+			sourceTree = "<group>";
+		};
+		GG1000020000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000010000000000000001 /* QuickSlotsApp.swift */,
+				BB1000020000000000000001 /* AppDelegate.swift */,
+				BB1000030000000000000001 /* AppCoordinator.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GG1000030000000000000001 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000040000000000000001 /* StatusBarController.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		GG1000040000000000000001 /* Popover */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000050000000000000001 /* PopoverViewModel.swift */,
+				BB1000060000000000000001 /* PopoverContentView.swift */,
+				BB1000070000000000000001 /* SlotRowView.swift */,
+				BB1000080000000000000001 /* PopoverKeyMonitor.swift */,
+			);
+			path = Popover;
+			sourceTree = "<group>";
+		};
+		GG1000050000000000000001 /* Hotkeys */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000090000000000000001 /* HotkeyModels.swift */,
+				BB1000100000000000000001 /* CarbonHotkeyEngine.swift */,
+				BB1000110000000000000001 /* EventTapHotkeyEngine.swift */,
+				BB1000120000000000000001 /* GlobalHotkeyManager.swift */,
+			);
+			path = Hotkeys;
+			sourceTree = "<group>";
+		};
+		GG1000060000000000000001 /* Accessibility */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000130000000000000001 /* AccessibilityManager.swift */,
+				BB1000140000000000000001 /* WindowSwitcher.swift */,
+				BB1000150000000000000001 /* OnboardingWindowController.swift */,
+			);
+			path = Accessibility;
+			sourceTree = "<group>";
+		};
+		GG1000070000000000000001 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000160000000000000001 /* SettingsWindowController.swift */,
+				BB1000170000000000000001 /* SettingsView.swift */,
+				BB1000180000000000000001 /* LaunchAtLoginManager.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		GG1000080000000000000001 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000190000000000000001 /* SettingsStore.swift */,
+				BB1000200000000000000001 /* SlotStore.swift */,
+				BB1000210000000000000001 /* AppCatalog.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		GG1000090000000000000001 /* HUD */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000220000000000000001 /* MiniSwitcherController.swift */,
+				BB1000230000000000000001 /* MiniSwitcherHUDView.swift */,
+			);
+			path = HUD;
+			sourceTree = "<group>";
+		};
+		GG1000100000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB1000240000000000000001 /* Assets.xcassets */,
+				BB1000250000000000000001 /* Info.plist */,
+				BB1000260000000000000001 /* QuickSlots.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		GG2000010000000000000001 /* QuickSlotsTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB2000010000000000000001 /* SlotStoreTests.swift */,
+				BB2000020000000000000001 /* SettingsStoreTests.swift */,
+				BB2000030000000000000001 /* FuzzyMatcherTests.swift */,
+				BB2000040000000000000001 /* MiniSwitcherStateTests.swift */,
+			);
+			path = QuickSlotsTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD1000010000000000000001 /* QuickSlots */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC2000010000000000000001 /* Build configuration list for PBXNativeTarget "QuickSlots" */;
+			buildPhases = (
+				EE1000020000000000000001 /* Sources */,
+				EE1000010000000000000001 /* Frameworks */,
+				EE1000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuickSlots;
+			productName = QuickSlots;
+			productReference = BB0000010000000000000001 /* QuickSlots.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DD2000010000000000000001 /* QuickSlotsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC2000020000000000000001 /* Build configuration list for PBXNativeTarget "QuickSlotsTests" */;
+			buildPhases = (
+				EE2000020000000000000001 /* Sources */,
+				EE2000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC1000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = QuickSlotsTests;
+			productName = QuickSlotsTests;
+			productReference = BB0000020000000000000001 /* QuickSlotsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FF0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					DD1000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					DD2000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = DD1000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = CC2000000000000000000001 /* Build configuration list for PBXProject "QuickSlots" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GG0000010000000000000001 /* Root */;
+			productRefGroup = GG0000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD1000010000000000000001 /* QuickSlots */,
+				DD2000010000000000000001 /* QuickSlotsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE1000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000240000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE1000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000010000000000000001 /* QuickSlotsApp.swift in Sources */,
+				AA1000020000000000000001 /* AppDelegate.swift in Sources */,
+				AA1000030000000000000001 /* AppCoordinator.swift in Sources */,
+				AA1000040000000000000001 /* StatusBarController.swift in Sources */,
+				AA1000050000000000000001 /* PopoverViewModel.swift in Sources */,
+				AA1000060000000000000001 /* PopoverContentView.swift in Sources */,
+				AA1000070000000000000001 /* SlotRowView.swift in Sources */,
+				AA1000080000000000000001 /* PopoverKeyMonitor.swift in Sources */,
+				AA1000090000000000000001 /* HotkeyModels.swift in Sources */,
+				AA10001000000000000001 /* CarbonHotkeyEngine.swift in Sources */,
+				AA1000110000000000000001 /* EventTapHotkeyEngine.swift in Sources */,
+				AA1000120000000000000001 /* GlobalHotkeyManager.swift in Sources */,
+				AA1000130000000000000001 /* AccessibilityManager.swift in Sources */,
+				AA1000140000000000000001 /* WindowSwitcher.swift in Sources */,
+				AA1000150000000000000001 /* OnboardingWindowController.swift in Sources */,
+				AA1000160000000000000001 /* SettingsWindowController.swift in Sources */,
+				AA1000170000000000000001 /* SettingsView.swift in Sources */,
+				AA1000180000000000000001 /* LaunchAtLoginManager.swift in Sources */,
+				AA1000190000000000000001 /* SettingsStore.swift in Sources */,
+				AA1000200000000000000001 /* SlotStore.swift in Sources */,
+				AA1000210000000000000001 /* AppCatalog.swift in Sources */,
+				AA1000220000000000000001 /* MiniSwitcherController.swift in Sources */,
+				AA1000230000000000000001 /* MiniSwitcherHUDView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE2000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2000010000000000000001 /* SlotStoreTests.swift in Sources */,
+				AA2000020000000000000001 /* SettingsStoreTests.swift in Sources */,
+				AA2000030000000000000001 /* FuzzyMatcherTests.swift in Sources */,
+				AA2000040000000000000001 /* MiniSwitcherStateTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC1000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD1000010000000000000001 /* QuickSlots */;
+			targetProxy = CC1000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CC3000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CC3000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CC3000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = QuickSlots/Resources/QuickSlots.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuickSlots/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quickslots.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		CC3000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = QuickSlots/Resources/QuickSlots.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuickSlots/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quickslots.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		CC3000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quickslots.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuickSlots.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuickSlots";
+			};
+			name = Debug;
+		};
+		CC3000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quickslots.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuickSlots.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuickSlots";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CC2000000000000000000001 /* Build configuration list for PBXProject "QuickSlots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC3000010000000000000001 /* Debug */,
+				CC3000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC2000010000000000000001 /* Build configuration list for PBXNativeTarget "QuickSlots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC3000030000000000000001 /* Debug */,
+				CC3000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC2000020000000000000001 /* Build configuration list for PBXNativeTarget "QuickSlotsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC3000050000000000000001 /* Debug */,
+				CC3000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FF0000010000000000000001 /* Project object */;
+}
