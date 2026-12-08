@@ -125,6 +125,10 @@ fi
 
 printf 'APPL????' > "$CONTENTS_DIR/PkgInfo"
 
+if [[ -f "$ROOT_DIR/QuickSlots/Resources/AppIcon.icns" ]]; then
+  cp "$ROOT_DIR/QuickSlots/Resources/AppIcon.icns" "$RESOURCES_DIR/AppIcon.icns"
+fi
+
 if command -v codesign >/dev/null 2>&1; then
   echo "==> Ad-hoc code signing $APP_BUNDLE..."
   codesign --force --deep --sign - \
