@@ -8,6 +8,14 @@ A fast, lightweight, native macOS 13+ menu bar app written in Swift (SwiftUI + A
 
 ---
 
+## Screenshots
+
+| Menu Bar Popover (`⌥Space`) | Mini Cmd+Tab HUD (`⌥Tab`) |
+| :---: | :---: |
+| <img src="docs/screenshots/popover.jpg" alt="QuickSlots Menu Bar Popover" width="320" /> | <img src="docs/screenshots/mini-hud.png" alt="QuickSlots Mini Cmd+Tab HUD" width="440" /> |
+
+---
+
 ## How to Use
 
 ### 1. Launch QuickSlots
